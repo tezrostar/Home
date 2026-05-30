@@ -1,0 +1,10 @@
+{
+  "dependencies": {
+    "madge": "^8.0.0"
+  },
+  "_npx": {
+    "packages": [
+      "madge"
+    ]
+  }
+}

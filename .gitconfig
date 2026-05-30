@@ -1,0 +1,12 @@
+[user]
+	email = tezrostar@gmail.com
+	name = TezroStar
+[http]
+	version = HTTP/1.1
+	postBuffer = 524288000
+	lowSpeedLimit = 0
+	lowSpeedTime = 999999
+[credential]
+	helper = store
+[commit]
+	gpgsign = false

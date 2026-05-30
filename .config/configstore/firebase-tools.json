@@ -1,0 +1,40 @@
+{
+	"motd": {
+		"cloudBuildErrorAfter": 1594252800000,
+		"cloudBuildWarnAfter": 1590019200000,
+		"defaultNode10After": 1594252800000,
+		"minVersion": "3.0.5",
+		"node8DeploysDisabledAfter": 1613390400000,
+		"node8RuntimeDisabledAfter": 1615809600000,
+		"node8WarnAfter": 1600128000000,
+		"fetched": 1780090361877
+	},
+	"gemini": true,
+	"usage": true,
+	"analytics-uuid": "1a266694-986c-496e-80f4-a74657749c2b",
+	"user": {
+		"iss": "accounts.google.com",
+		"azp": "563584335869-fgrhgmd47bqnekij5i8b5pr03ho849e6.apps.googleusercontent.com",
+		"aud": "563584335869-fgrhgmd47bqnekij5i8b5pr03ho849e6.apps.googleusercontent.com",
+		"sub": "116522341505628728108",
+		"email": "tezrosuperr@gmail.com",
+		"email_verified": true,
+		"at_hash": "BSi8Itg-_hjYShk_Sul0bQ",
+		"iat": 1779422801,
+		"exp": 1779426401
+	},
+	"tokens": {
+		"expires_at": 1780093960778,
+		"refresh_token": "1//0gkEg4IEiD8MYCgYIARAAGBASNwF-L9IrXcEA_rKptRoCSWVQyFpwEhBo-tCUWXg0k0hgYNsJEwJI3shsGWWHkwtCIkPAln9dek0",
+		"scopes": [],
+		"access_token": "ya29.a0AQvPyIMBgFMwxcFuNZYg9a9W47NuE_Gmf_OrPFf4h9LaYPgG-UM5Q0mPYXuj5k98KctIhY-yrENS-SI8r4aR4dADoSmdqmhMerOur1XHGa__u3v8vg-mPwZ1nd_23Y5ov60wHw3BrG0ZwJTWDudRWsH_4sL4zzblE0vn7Z66iTeIv46BZ9d3OeVrnWh3SVHBm7PYKyno_DoNLgaCgYKAbcSARcSFQHGX2MiKWsbnQQabNxeJn_FuMXlBQ0213",
+		"expires_in": 3599,
+		"scope": "https://www.googleapis.com/auth/cloudplatformprojects.readonly https://www.googleapis.com/auth/firebase https://www.googleapis.com/auth/userinfo.email openid https://www.googleapis.com/auth/cloud-platform",
+		"token_type": "Bearer",
+		"id_token": "eyJhbGciOiJSUzI1NiIsImtpZCI6IjA2YzdjNDc2NzliODA4ZmNlZGY3MzkxZDdiMWUzNjU3YmNhMzBkYmIiLCJ0eXAiOiJKV1QifQ.eyJpc3MiOiJhY2NvdW50cy5nb29nbGUuY29tIiwiYXpwIjoiNTYzNTg0MzM1ODY5LWZncmhnbWQ0N2JxbmVraWo1aThiNXByMDNobzg0OWU2LmFwcHMuZ29vZ2xldXNlcmNvbnRlbnQuY29tIiwiYXVkIjoiNTYzNTg0MzM1ODY5LWZncmhnbWQ0N2JxbmVraWo1aThiNXByMDNobzg0OWU2LmFwcHMuZ29vZ2xldXNlcmNvbnRlbnQuY29tIiwic3ViIjoiMTE2NTIyMzQxNTA1NjI4NzI4MTA4IiwiZW1haWwiOiJ0ZXpyb3N1cGVyckBnbWFpbC5jb20iLCJlbWFpbF92ZXJpZmllZCI6dHJ1ZSwiYXRfaGFzaCI6IkIzRHhfMGlDcFNRTnBjcHM2QTRtYVEiLCJpYXQiOjE3ODAwOTAzNjIsImV4cCI6MTc4MDA5Mzk2Mn0.TpgpGyb2Ed6HZc5u7qUOYxS4kv6FapcBY7YwyoHPB_OzM9vYRqK-KZ4m-z4ko70bGSiHXPdb8CZJHajSu65WUG7E5bVfe8s7Ey5__LdyDN2QgJd7-TuyLRtp2CbcQgLoQTyxjg8gevn-6yM1M0UY-zNT-SImI6-1pGivzs6G-m5N1okVbKNK8vBUnEd0J47fQ4txcR_KrLjPZhhHMLl29bV9I00Mch8uvRdsUTpdZZClLq_7RNerav9qHCWqUGVTeG2E4WysPf2ksaNzz0FCy9igB8aTNQuQ08-AHMLIDDkCRCQqCe4Z1NtEJaDnPZ_dSFfCtFgNuuh3dDjkZn2xDg"
+	},
+	"activeProjects": {
+		"/data/data/com.termux/files/home/bank": "tezro-super"
+	},
+	"lastError": 1780090371801
+}

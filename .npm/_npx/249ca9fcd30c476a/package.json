@@ -1,0 +1,10 @@
+{
+  "dependencies": {
+    "expo": "^55.0.24"
+  },
+  "_npx": {
+    "packages": [
+      "expo"
+    ]
+  }
+}

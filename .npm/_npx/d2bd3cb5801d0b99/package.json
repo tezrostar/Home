@@ -1,0 +1,10 @@
+{
+  "dependencies": {
+    "depcheck": "^1.4.7"
+  },
+  "_npx": {
+    "packages": [
+      "depcheck"
+    ]
+  }
+}
